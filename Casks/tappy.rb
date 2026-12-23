@@ -1,6 +1,6 @@
 cask "tappy" do
-  version "1.0"
-  sha256 "03e7b4ea00b97eabd67d7db96dccac883c68ae717649462b56896bc7cb655f8f"
+  version "1.2"
+  sha256 "725fdf82a6cd1dacde3c426a24d6614b8e659d303653a908affeea94fcdb4b8f"
 
   url "https://tappy.klehva.com/Tappy-#{version}.dmg"
   name "Tappy"
@@ -12,6 +12,7 @@ cask "tappy" do
     regex(/href=.*?Tappy[._-]v?(\d+(?:\.\d+)+)\.dmg/i)
   end
 
+  auto_updates true
   depends_on macos: :ventura
 
   app "Tappy.app"

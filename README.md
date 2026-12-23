@@ -8,4 +8,4 @@ Mac apps from [Klehva Tech](https://klehva.com/#mac-apps).
 | [Kestrel](https://kestrel.klehva.com): Mac health, files and clean-up | `brew install --cask klehvatech/tap/kestrel` | macOS 26 or later, Apple silicon |
 | [Lense](https://lense.klehva.com): voice assistant that uses your Mac | `brew install --cask klehvatech/tap/lense` | macOS 15 or later, Apple silicon, your own Anthropic API key |
 
-Upgrade with `brew upgrade --cask <name>`. Every app is signed by Klehva Tech Limited and notarized by Apple.
+The apps offer new versions themselves. To upgrade with Homebrew instead, run `brew upgrade --cask --greedy <name>`. Every app is signed by Klehva Tech Limited and notarized by Apple.

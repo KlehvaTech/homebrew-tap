@@ -1,6 +1,6 @@
 cask "lense" do
-  version "0.1.0"
-  sha256 "5af3eb7a7c592236775f069d829b97840f0161157bea66fbf8184c5e50944e5f"
+  version "0.2.0"
+  sha256 "6ad47b5f0f7c2216668c245ec639417775fe0a112878178450480fa0ca78436b"
 
   url "https://lense.klehva.com/Lense-#{version}.dmg"
   name "Lense"
@@ -12,6 +12,7 @@ cask "lense" do
     regex(/href=.*?Lense[._-]v?(\d+(?:\.\d+)+)\.dmg/i)
   end
 
+  auto_updates true
   depends_on arch: :arm64
   depends_on macos: :sequoia
 
