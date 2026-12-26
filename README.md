@@ -9,4 +9,4 @@ Mac apps from [Klehva Tech](https://klehva.com/#mac-apps).
 | [Lense](https://lense.klehva.com): voice assistant that uses your Mac | `brew install --cask klehvatech/tap/lense` | macOS 15 or later, Apple silicon, your own Anthropic API key |
 | [Clockee](https://clockee.klehva.com): flip clock screen saver | `brew install --cask klehvatech/tap/clockee` | macOS 14 or later |
 
-Tappy, Kestrel and Lense offer new versions themselves. To upgrade one with Homebrew instead, run `brew upgrade --cask --greedy <name>`. Clockee does not check for updates, so upgrade it with `brew upgrade --cask clockee`. Every app is signed by Klehva Tech Limited and notarized by Apple.
+The apps offer new versions themselves. To upgrade with Homebrew instead, run `brew upgrade --cask --greedy <name>`. If you have Clockee 1.0, upgrade it this way, because that version cannot check for updates. Every app is signed by Klehva Tech Limited and notarized by Apple.
