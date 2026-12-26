@@ -1,6 +1,6 @@
 cask "clockee" do
-  version "1.3"
-  sha256 "01cf88e912bf26e05ceefba323deec8dade73e6a3a2aca93db4f44fefb1141ee"
+  version "1.3.1"
+  sha256 "f3b2d043840065f88953d16c4557248cf0146b6416b7bc0509085df9aa940ada"
 
   url "https://clockee.klehva.com/Clockee-#{version}.dmg"
   name "Clockee"
